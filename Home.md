@@ -28,7 +28,7 @@
 
 ## 인터페이스
 
-[[카메라 장인⭐️](https://www.notion.so/66c4aa36936b40fe91135e15844edc2d?pvs=21)](https://www.notion.so/66c4aa36936b40fe91135e15844edc2d?pvs=21)
+[카메라 장인⭐️](https://github.com/Mnet-F1/Java-Practice/blob/main/training-for-interface/camera.md)
 
 ## 종합
 
