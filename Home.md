@@ -1,5 +1,5 @@
-![header](https://capsule-render.vercel.app/api?text=Hello%World!?&animation=fadeIn&type=transparent&fontColor=d6ace6)
-
+![header](https://capsule-render.vercel.app/api?text=Mnet.F1&animation=fadeIn&type=transparent&fontColor=d6ace6)
+# 😤 Let's Training
 ## 배열
 
 [신발 사이즈 찍어보기 ⭐️](https://github.com/Mnet-F1/Java-Practice/blob/main/training-for-array/shoeSize.md)
@@ -35,3 +35,6 @@
 ## 종합
 
 [도서 관리 시스템 ⭐️⭐️⭐️⭐️](https://github.com/Mnet-F1/Java-Practice/blob/main/training-for-interface/camera.md)
+# 🤔 회고
+- 회고방식은 YMT를 이용함
+- 한주의 마지막 금요일날 작성
