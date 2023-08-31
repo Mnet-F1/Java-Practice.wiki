@@ -29,7 +29,7 @@
     💬 이로운
   </summary>
   <ul>
-   <li><a href="/">08월 31일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/git">08월 31일</a></li>
   </ul>
  </details>
  <details>
