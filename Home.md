@@ -32,6 +32,8 @@
 
 [카메라 장인⭐️](https://github.com/Mnet-F1/Java-Practice/blob/main/training-for-interface/camera.md)
 
+## 자바스크립트
+[자바스크립트 이벤트제어 ⭐️⭐️]()
 ## 종합
 
 [도서 관리 시스템 ⭐️⭐️⭐️⭐️](https://github.com/Mnet-F1/Java-Practice/blob/main/training-for-interface/camera.md)
