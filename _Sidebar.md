@@ -22,6 +22,7 @@
   </summary>
   <ul>
    <li><a href="/">08월 31일</a></li>
+   <li><a href="/">09월03일</a></li>
   </ul>
  </details>
  <details>
