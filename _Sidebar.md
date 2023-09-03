@@ -21,7 +21,7 @@
     💬 민동찬
   </summary>
   <ul>
-   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/09%EC%9B%9403%EC%9D%BC">09월 03일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/WebJDBC-%EC%98%88%EC%A0%9C%EC%9D%98-%EA%B5%AC%EC%A1%B0">09월 03일</a></li>
   </ul>
  </details>
  <details>
