@@ -21,8 +21,7 @@
     💬 민동찬
   </summary>
   <ul>
-   <li><a href="/">08월 31일</a></li>
-   <li><a href="/">09월03일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/09%EC%9B%9403%EC%9D%BC">09월 03일</a></li>
   </ul>
  </details>
  <details>
