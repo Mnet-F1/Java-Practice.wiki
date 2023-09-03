@@ -1,5 +1,4 @@
-# WebJDBC의 구조
-## html, jsp Part
+# html, jsp Part
 ****Emp : 화면에 보여줄 정보가 있을 때
 
 ****Action : 정보를 보여줄 필요가 없어서 그냥 실행 결과만 알려줄 때
@@ -37,7 +36,7 @@ Eclipse에서는 commit하는 과정이 없었는데 db에 자동저장 되는 �
 > //기본설정이 true이므로 다시 바꿔주자
 ***
 
-## java part
+# java part
 
 ![java part](https://github.com/Mnet-F1/Java-Practice/assets/75743050/a86b4bad-12da-403b-b8b8-18f0fd2c05b9)
 
