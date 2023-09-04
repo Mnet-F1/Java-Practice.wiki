@@ -46,7 +46,7 @@
     💬 류수환
   </summary>
   <ul>
-   <li><a href="/">08월 31일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/%EC%8B%B1%EA%B8%80%ED%86%A4-%ED%8C%A8%ED%84%B4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C">09월 04일</a></li>
   </ul>
  </details>
 
