@@ -30,6 +30,7 @@
   </summary>
   <ul>
    <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/git">08월 30일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/git">09월 04일</a></li>
   </ul>
  </details>
  <details>
