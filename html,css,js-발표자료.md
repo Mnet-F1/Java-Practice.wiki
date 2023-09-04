@@ -5,9 +5,10 @@
 
 > visual studio code를 열어서 새로운 폴더를 하나 만들어주세요!!
 > 
-- 폴더구조
-    
-    ![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/df9a2486-6472-49d6-ae3a-f4fb5039deaf/Untitled.png)
+<details>
+<summary>폴더구조</summary>
+ <img src="https://github.com/Mnet-F1/Java-Practice/assets/114975279/a9518f65-f854-4959-b83b-c4fcbeb73c40" width="300" height="300"/>
+</details>
     
 
 # 1. html
@@ -72,8 +73,8 @@
 ```
 
 눈치를 채셨나요? 모든 요소들이 블럭 처럼 쌓이고 있습니다. 우리는 이걸 block element라고 합니다.
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/114975279/71dea361-e836-4063-9787-7692a1d3e534" height="400"/>
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/65779edd-7f58-480d-b3ad-1b03eb851b69/Untitled.png)
 
 ### 인라인 요소
 
@@ -89,8 +90,8 @@
   </form>
 </body>
 ```
+![image](https://github.com/Mnet-F1/Java-Practice/assets/114975279/041d06f2-53be-45b2-b3ed-178e8b6fd533)
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/0be9fe3e-c9ba-497e-9ef3-6e358db38c5d/Untitled.png)
 
 어라, 아까는 블럭처럼 쌓이던 요소들이 가로로 길게 늘어집니다.
 
@@ -158,8 +159,7 @@ h1 {
 ```
 
 css 파일에 이렇게 적어봅시다
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/7aa9981a-2ec7-4d95-baea-08c30c226d42/Untitled.png)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/114975279/d580c379-fbc3-406e-a6e5-4823fdaf15d2" width="80%" height="400">
 
 이렇게 제목이 빨갛게 변했다면 css파일 연결이 잘 된것입니다.
 
@@ -268,8 +268,7 @@ form 태그를 감싸고 있는 div태그를 움직여 로그인 폼을 중앙�
   width: 100%;
 }
 ```
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/0ae4e8e5-d320-49b5-a790-2399a6ea9fdd/Untitled.png)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/114975279/ff285d82-4516-4dfc-b55f-038981f04210" height="500">
 
 ```css
 * {
@@ -387,8 +386,7 @@ console.log(idInput);
 ```
 
 이렇게 코드를 작성 후 콘솔창을 보면
-
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/068dc741-7623-4533-996b-deb23bc73493/Untitled.png)
+![image](https://github.com/Mnet-F1/Java-Practice/assets/114975279/a83220dd-14c7-403f-8dfc-6c545501fa9b)
 
 돔이 잘 잡혀있는 것을 볼 수 있습니다.
 
@@ -403,7 +401,7 @@ const loginBtn = document.getElementById("login_btn");
 console.log(loginBtn);
 ```
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/70f2a494-3ef7-47d6-be23-38335491702c/Untitled.png)
+![image](https://github.com/Mnet-F1/Java-Practice/assets/114975279/d2ff3fe4-3ad9-40c6-b0ae-f018b1e1f078)
 
 역시 잘 잡힌것을 확인할 수 있습니다.
 
@@ -434,8 +432,8 @@ function getInputValue() {
 ```
 
 원하는 돔 객체의 value값을 input에 담아주고 그걸 리턴해줍니다. 그 전에 콘솔로 한번 찍어서 보여주도록 하면..
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/114975279/731c3775-3a67-4051-82ff-78abd1b2b45d" width="400" height="400">
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/54eda706-2c8b-411e-af0b-e8c1de12c6fc/Untitled.png)
 
 내가 input에 적는 내용들이 콘솔에 잘 들어가게 됩니다!! 이로써 우리는 inputValue에 내가 적은 내용들이 들어간다는 것을 알게 되었습니다.
 
@@ -552,7 +550,7 @@ function onSubmitListener() {
 
 아까 이벤트 함수에 조건을 주었습니다 getInputValue라는 우리가 만든 함수도 사용을 해봤습니다
 
-![Untitled](https://prod-files-secure.s3.us-west-2.amazonaws.com/ad02f7bd-0272-4abf-a80c-12f780d956df/22570afa-eff3-4840-adb9-a16149821bf4/Untitled.png)
+![image](https://github.com/Mnet-F1/Java-Practice/assets/114975279/ae144853-ff56-4d9d-bdee-8febe8f941bb)
 
 아이디를 적지 않았더니 이런 문구가 떳습니다. 이것이 validation의 기초입니다!!
 
