@@ -13,7 +13,7 @@
     💬 김진선
   </summary>
   <ul>
-   <li><a href="/">08월 31일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/%EC%84%9C%EB%B8%94%EB%A6%BF%EA%B3%BC-JSP">09월 04일</a></li>
   </ul>
  </details>
  <details>
