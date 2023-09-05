@@ -109,7 +109,8 @@ static String password = &quot;hr&quot;;
 <li>jsp 페이지에서 변수나 표현식의 값을 출력할 때 사용한다.</li>
 <li>동적인 데이터를 간편하게 출력하는데 유용하다.</li>
 </ul>
-<pre><code class="language-java">	&lt;%
+```	
+&lt;%
     String msg = &quot;&quot;;
 	if (board == null) {
 		msg = &quot;사용자 아이디 또는 패스워드가 틀렸습니다. 다시 입력하세요.&quot;;
@@ -123,7 +124,8 @@ pwd : &lt;%=board.getPwd() %&gt;
 	&lt;%
 	}
 	%&gt;
-</code></pre>
+```
+
 <h3><strong>4. &lt;% %&gt; 스크립트릿태그</strong></h3>
 <ul>
 <li>jsp 페이지 내에서 java코드를 실행할 때 사용한다.</li>
