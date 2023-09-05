@@ -2,42 +2,37 @@
 <body>
 <!--StartFragment--><h1>서블릿과 JSP</h1>
 <ul>
-<li>
 <p>Apach, Tomcat, Oracle</p>
-<p>아파치 : 웹 서버 기능</p>
-<p>아파치 톰캣 : WAS 기능 = 웹 컨테이너</p>
-<p>웹 애플리케이션은 톰캣과 같은 웹 컨테이너에서 실행되는 구조</p>
-<p>
-![img1 daumcdn](https://github.com/Mnet-F1/Java-Practice/assets/109481825/0565ac02-c17f-42f5-98d1-df3a09a77795)
-</p>
-</li>
+<li>아파치 : 웹 서버 기능</li>
+<li>아파치 톰캣 : WAS 기능 = 웹 컨테이너</li>
+<li>웹 애플리케이션은 톰캣과 같은 웹 컨테이너에서 실행되는 구조</li>
 </ul>
 <h1><strong>서블릿이란?</strong></h1>
+<p>
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/75cb5b66-74ca-40b4-b2b8-a573d9271607">
+</p>
 <ul>
 <li>클라이언트의 요청에 따라 동적으로 서비스를 제공하는 자바 클래스. 서버 쪽에서 실행.</li>
 <li>독자적으로 실행되지 못하고 JSP/Servlet 컨테이너에서 실행</li>
 <li>스레드 방식</li>
 </ul>
 <p>
-![jsp1](https://github.com/Mnet-F1/Java-Practice/assets/109481825/922aa346-3368-4f3a-a1e6-34769c5335f1)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/1cb5e337-2986-434b-92cb-55656fff711a">
 </p>
 <p>
-![jsp2](https://github.com/Mnet-F1/Java-Practice/assets/109481825/11a0ee50-8bd7-4b3c-a98f-f6c9b4de6ce4)
-</p>
-<p>
-![img1 daumcdn](https://github.com/Mnet-F1/Java-Practice/assets/109481825/d2431919-94ed-4b59-811a-5781905f74ca)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/77c7292e-7e5e-4064-878a-2667f329aef9">
 </p>
 <p>xml에서 매핑하기</p>
 <p>
-![매핑명](https://github.com/Mnet-F1/Java-Practice/assets/109481825/36ffe235-7b06-4e97-acb0-2c150e5852fb)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/e59e5075-9d99-48e0-a30b-eca294b19435">
 </p>
 <p>서블릿 동작 과정</p>
 <p>
-![톰캣](https://github.com/Mnet-F1/Java-Practice/assets/109481825/731174b7-688f-41db-a0f7-f11e5db4b9a1)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/58b2c389-8c72-4c11-8bd1-75039e70b0b2">
 </p>
 <p>서블릿 생명 주기</p>
 <p>
-![서블릿주기](https://github.com/Mnet-F1/Java-Practice/assets/109481825/15b296a5-5e29-482a-b4e6-0cb116de63e8)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/754f2f3f-d2ba-4972-9cb1-59a50b93a8ad">
 </p>
 <h3>클라이언트가 최초로 서블릿을 요청했을 때</h3>
 <p>→ WAS는 서블릿이 메모리에 로드되어 있는지 확인</p>
@@ -47,10 +42,11 @@
 <p>→ WAS 서블릿이 메모리에 로드되어 있는지 확인</p>
 <p>→메모리에 있으므로 이를 재사용하여 바로 doGet() / doPost() 메서드 호출하여 서비스</p>
 <p>결론 : 서블릿 스레드 방식으로 동작 : 메모리에 존재하는 서블릿을 재사용함으로써 훨씬 효율적으로 동작</p>
+<p></p>
+
 <h2>GET / POST 전송 방식</h2>
 <p><strong>GET</strong> : URL 주소에 데이터를 붙여서 전송하는 방식</p>
 <p><strong>POST</strong> : 전송하는 데이터를 숨겨서 전송 -&gt; 보안성이 좋음</p>
-
 
   | GET 방식 | POST 방식
 -- | -- | --
@@ -130,6 +126,9 @@ while (enu.hasMoreElements()) {
 <p>ex) getParameter(name)으로 값을 가져올 때</p>
 <h1>JSP란?</h1>
 <p>기능 다양 → 화면 구성 복잡 → 디자이너 역할이 커짐 → 서블릿에서 화면 기능을 분리 → 개발 후 재사용성과 유지관리 수월</p>
+<p>
+JSP는 컨테이너에서 자바로 변환되는 과정을 거치므로 JSP에서 제공하는 스크립트 요소를 이용하면 조건이나 상황에 맞게 HTML 태그를 선택적으로 전송할 수 있음 → 화면을 동적으로 구성
+</p>
 <p>톰캣 컨테이너에서 JSP 변환 과정</p>
 <ul>
 <li>변환 단계 : JPS → JAVA 파일</li>
