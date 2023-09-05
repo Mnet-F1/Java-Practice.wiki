@@ -5,7 +5,7 @@
     💬 김완
   </summary>
   <ul>
-   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/%EA%B0%9D%EC%A0%9C%EC%A7%80%ED%96%A5(%EC%BA%A1%EC%8A%90%ED%99%94,-%EC%B6%94%EC%83%81%ED%99%94">09월 05일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/%EA%B0%9D%EC%A0%9C%EC%A7%80%ED%96%A5(%EC%BA%A1%EC%8A%90%ED%99%94,-%EC%B6%94%EC%83%81%ED%99%94)">09월 05일</a></li>
   </ul>
  </details>
  <details>
