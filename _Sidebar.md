@@ -38,7 +38,7 @@
     💬 김태호
   </summary>
   <ul>
-   <li><a href="/">08월 31일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/JSP-%ED%99%9C%EC%9A%A9-%ED%83%9C%EA%B7%B8%EB%93%A4">09월 04일</a></li>
   </ul>
  </details>
  <details>
