@@ -3,6 +3,10 @@
 <!--StartFragment--><h1>서블릿과 JSP</h1>
 <ul>
 <p>Apach, Tomcat, Oracle</p>
+<p>
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/08e2130b-8e7f-40d1-af94-02bdd1c62557">
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/7add2035-08a2-445e-99f4-e46b7949e947">
+</p>
 <li>아파치 : 웹 서버 기능</li>
 <li>아파치 톰캣 : WAS 기능 = 웹 컨테이너</li>
 <li>웹 애플리케이션은 톰캣과 같은 웹 컨테이너에서 실행되는 구조</li>
