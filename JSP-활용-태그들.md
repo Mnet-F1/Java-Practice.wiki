@@ -142,7 +142,7 @@ pwd : &lt;%=board.getPwd() %&gt;
 <h2>JSP 표준 action태그</h2>
 <h3>&lt;JSP 액션태그를 사용하는 이유&gt;</h3>
 <p>JSP 페이지에서 Java 코드 블록을 사용하지 않고도 동적 웹페이지를 생성하는데 도움을 준다. 즉, java 코드로 작성하면 복잡했던 코드를 간소화할 수 있고, 정보들을 처리하는 실행영역과 화면을 보여주는 뷰 영역을 분리하여 가독성을 향상시키고 유지관리를 쉽게 할 수 있다.</p>
-<h2><strong><a href="jsp:useBean">jsp:useBean</a></strong></h2>
+<h2><strong><a href="jsp:useBean">&lt;jsp:useBean&gt;</a></strong></h2>
 <ul>
 <li>javaBean 객체를 생성할 수 있는 태그 (javaBean : 재사용이 가능한 java클래스)</li>
 <li>즉, 이 태그를 통해 java클래스의 객체를 생성할 수 있다.</li>
@@ -166,7 +166,7 @@ User emp = new User();//java식 객체생성//변경
 </ul>
 </li>
 </ul>
-<h2><strong><a href="jsp:setProperty">jsp:setProperty</a><a href="jsp:getProperty">jsp:getProperty</a></strong></h2>
+<h2><strong><a href="jsp:setProperty">&lt;jsp:setProperty&gt;</a><a href="jsp:getProperty">&lt;jsp:getProperty&gt;</a></strong></h2>
 <ul>
 <li>java에서 getter/setter 메서드를 javaBean으로 사용하는 형태이다.</li>
 <li>이 태그를 통해 java 클래스의 get, set메서드들을 사용할 수 있다.</li>
