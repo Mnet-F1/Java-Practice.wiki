@@ -26,7 +26,7 @@
 <li>다른 jsp페이지나 외부 리소스를 현재 페이지에 포함시킬 때 사용한다.</li>
 <li>예시 그림</li>
 </ul>
-<p>![image](https://github.com/Mnet-F1/Java-Practice/assets/112153004/725aeb35-bf72-401d-83c5-95e37cb05c36)</p>
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/112153004/a906ac83-62eb-4a2a-ac13-c4c02dcf8acd" width:"80" height:"80"/>
 <ol start="3">
 <li>Taglib 지시자</li>
 </ol>
