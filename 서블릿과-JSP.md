@@ -79,7 +79,7 @@ private void doHandle(HttpServletRequest request, HttpServletResponse response) 
 <li>
 <p>서블릿을 활용한 CalcServlet 예시</p>
 <p>
-![SE-c9ee730d-79ee-48d2-b9ee-d1d82a1cf870](https://github.com/Mnet-F1/Java-Practice/assets/109481825/ec528a50-bca6-461f-9316-a186e7dd29b6)
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/084dc0a8-87a4-497e-ab6b-a7451211c6d7">
 </p>
 <h2>입력</h2>
 <h3>HttpServletRequest request, HttpServletResponse response</h3>
