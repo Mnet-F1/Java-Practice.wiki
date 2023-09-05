@@ -128,6 +128,11 @@ while (enu.hasMoreElements()) {
 <h2>JNDI</h2>
 <p>필요한 자원을 키/값(Key/Value) 쌍으로 저장한 후 필요할 때 키를 이용해 값을 얻는 방법</p>
 <p>ex) getParameter(name)으로 값을 가져올 때</p>
+<p>
+<h2>Servlet & http package list</h2>
+<p>JSP에서는 사용하지 않음 -> JSP의 편리함</p>
+<img src="https://github.com/Mnet-F1/Java-Practice/assets/109481825/e6e8c88d-c297-47c2-a4d1-646695de3844">
+</p>
 <h1>JSP란?</h1>
 <p>기능 다양 → 화면 구성 복잡 → 디자이너 역할이 커짐 → 서블릿에서 화면 기능을 분리 → 개발 후 재사용성과 유지관리 수월</p>
 <p>
