@@ -98,7 +98,7 @@ for (String str : subject) {
      System.out.println(str);
 }
 </code></pre>
-<p>같은 name에 대해 여러 개의 값을 얻을 때 사용</p>
+<p>같은 name에 대해 여러 개의 값을 얻을 때 사용 : checkbox나 select와 같이 중복값 받을 때</p>
 <h3>Enumeration value = request.getParameterNames()</h3>
 <pre><code class="language-java">Enumeration enu = request.getParameterNames(); // name을 모를 때
 while (enu.hasMoreElements()) {
