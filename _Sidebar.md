@@ -39,6 +39,7 @@
   </summary>
   <ul>
    <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/JSP-%ED%99%9C%EC%9A%A9-%ED%83%9C%EA%B7%B8%EB%93%A4">09월 04일</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/MVC-%ED%8C%A8%ED%84%B4%EC%97%90-%EB%8C%80%ED%95%B4">09월 10일</a></li>
   </ul>
  </details>
  <details>
