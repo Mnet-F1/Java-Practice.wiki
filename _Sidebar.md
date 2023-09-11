@@ -31,7 +31,7 @@
   <ul>
    <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/git">08월 30일</a></li>
    <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/html,css,js-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C">09월 04일</a></li>
-   <li><a href="/">09월 11일(1편)</a></li>
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EA%B0%9C%EB%A1%A0-1%ED%8E%B8">09월 11일(1편)</a></li>
   </ul>
  </details>
  <details>
