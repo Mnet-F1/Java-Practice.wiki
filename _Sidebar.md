@@ -49,7 +49,7 @@
   </summary>
   <ul>
    <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/%EC%8B%B1%EA%B8%80%ED%86%A4-%ED%8C%A8%ED%84%B4-%EB%B0%9C%ED%91%9C%EC%9E%90%EB%A3%8C">09월 04일</a></li>
-   
+   <li><a href="https://github.com/Mnet-F1/Java-Practice/wiki/API-vs-%EB%9D%BC%EC%9D%B4%EB%B8%8C%EB%9F%AC%EB%A6%AC-vs-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8C%ED%81%AC">09월 12일</a></li>
   </ul>
  </details>
 
