@@ -9,7 +9,7 @@
 <img src="https://img.shields.io/badge/apache tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=white"> <img src="https://img.shields.io/badge/MyBatis-%232BA9E1.svg?style=for-the-badge&logoColor=white" /><br>
 **[Tool & Environment]**
 <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
-<img src="https://img.shields.io/badge/googledrive-4285F4.svg?&style=for-the-badge&logo=googledrive&logoColor=white">
+<img src="https://img.shields.io/badge/googledrive.svg?&style=for-the-badge&logo=googledrive&logoColor=white">
 ### ERD
 ![image](https://github.com/simidot/nctminiproject/assets/74632395/873f2013-46bb-42d4-809b-f65e0355cbe8)
 ### WIRE FRAME
