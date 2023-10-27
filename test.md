@@ -13,7 +13,7 @@
 <img src="https://img.shields.io/badge/googledrive-rainbow.svg?&style=for-the-badge&logo=googledrive&logoColor=rainbow">
 
 ### ERD
-![image](https://github.com/simidot/nctminiproject/assets/74632395/873f2013-46bb-42d4-809b-f65e0355cbe8)
+![image](https://github.com/Mnet-F1/Java-Practice/assets/109481825/df66fade-5bba-4013-ba58-4320b796b8a3)
 ### WIRE FRAME
 ![image](https://github.com/simidot/nctminiproject/assets/114278754/806cf5d0-b14e-47bc-96bd-64e00adb88f5)
 ![image](https://github.com/simidot/nctminiproject/assets/114278754/d9302fe2-c899-4055-8f0c-1d96dac8d6fb)
